@@ -1,5 +1,5 @@
 // QINGZHANG_OFFLINE_WORKER
-const VERSION='qingzhang-shell-v37-net-contribution-pie';
+const VERSION='qingzhang-shell-v38-public-pages-copy';
 const BUILD='1.11.2';
 const ROOT=new URL('./',self.location.href);
 const FILES=['./','./index.html','./app.js','./entry-tools.js','./invoice.js','./invoice-ui.js','./customer-combo.js','./core.js','./storage.js','./fx.js','./photos.js','./offline.js','./motion.js','./workflow.js','./backup-status.js','./cash-chart.js','./cash-insights.js','./summary-money.js','./style.css','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
